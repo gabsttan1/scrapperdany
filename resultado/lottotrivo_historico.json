@@ -1,9 +1,9 @@
 {
   "banca": "LottoTrivo",
-  "total_sorteios": 417,
+  "total_sorteios": 418,
   "primeiro_sorteio": "2026-11-09T01:30:00-03:00",
-  "ultimo_sorteio": "2026-12-20T15:30:00-03:00",
-  "atualizado_em": "2026-12-20T15:49:07-03:00",
+  "ultimo_sorteio": "2026-12-20T18:30:00-03:00",
+  "atualizado_em": "2026-12-20T19:19:19-03:00",
   "falhas": [],
   "draws": [
     {
@@ -23772,6 +23772,63 @@
           "posicao": 10,
           "numero": "1661",
           "grupo": "16"
+        }
+      ]
+    },
+    {
+      "id": "20261220183000",
+      "datetime": "2026-12-20T18:30:00-03:00",
+      "horario": "18:30",
+      "premios": [
+        {
+          "posicao": 1,
+          "numero": "9385",
+          "grupo": "22"
+        },
+        {
+          "posicao": 2,
+          "numero": "2770",
+          "grupo": "18"
+        },
+        {
+          "posicao": 3,
+          "numero": "1106",
+          "grupo": "02"
+        },
+        {
+          "posicao": 4,
+          "numero": "7293",
+          "grupo": "24"
+        },
+        {
+          "posicao": 5,
+          "numero": "7918",
+          "grupo": "05"
+        },
+        {
+          "posicao": 6,
+          "numero": "2965",
+          "grupo": "17"
+        },
+        {
+          "posicao": 7,
+          "numero": "7367",
+          "grupo": "17"
+        },
+        {
+          "posicao": 8,
+          "numero": "3777",
+          "grupo": "20"
+        },
+        {
+          "posicao": 9,
+          "numero": "3856",
+          "grupo": "14"
+        },
+        {
+          "posicao": 10,
+          "numero": "7689",
+          "grupo": "23"
         }
       ]
     }
