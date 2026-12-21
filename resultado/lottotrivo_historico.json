@@ -1,9 +1,9 @@
 {
   "banca": "LottoTrivo",
-  "total_sorteios": 418,
+  "total_sorteios": 420,
   "primeiro_sorteio": "2026-11-09T01:30:00-03:00",
-  "ultimo_sorteio": "2026-12-20T18:30:00-03:00",
-  "atualizado_em": "2026-12-20T19:19:19-03:00",
+  "ultimo_sorteio": "2026-12-20T22:30:00-03:00",
+  "atualizado_em": "2026-12-20T22:33:07-03:00",
   "falhas": [],
   "draws": [
     {
@@ -23829,6 +23829,120 @@
           "posicao": 10,
           "numero": "7689",
           "grupo": "23"
+        }
+      ]
+    },
+    {
+      "id": "20261220203000",
+      "datetime": "2026-12-20T20:30:00-03:00",
+      "horario": "20:30",
+      "premios": [
+        {
+          "posicao": 1,
+          "numero": "1230",
+          "grupo": "08"
+        },
+        {
+          "posicao": 2,
+          "numero": "5141",
+          "grupo": "11"
+        },
+        {
+          "posicao": 3,
+          "numero": "5303",
+          "grupo": "01"
+        },
+        {
+          "posicao": 4,
+          "numero": "2026",
+          "grupo": "07"
+        },
+        {
+          "posicao": 5,
+          "numero": "6401",
+          "grupo": "01"
+        },
+        {
+          "posicao": 6,
+          "numero": "2890",
+          "grupo": "23"
+        },
+        {
+          "posicao": 7,
+          "numero": "8602",
+          "grupo": "01"
+        },
+        {
+          "posicao": 8,
+          "numero": "7075",
+          "grupo": "19"
+        },
+        {
+          "posicao": 9,
+          "numero": "2383",
+          "grupo": "21"
+        },
+        {
+          "posicao": 10,
+          "numero": "3811",
+          "grupo": "03"
+        }
+      ]
+    },
+    {
+      "id": "20261220223000",
+      "datetime": "2026-12-20T22:30:00-03:00",
+      "horario": "22:30",
+      "premios": [
+        {
+          "posicao": 1,
+          "numero": "7535",
+          "grupo": "09"
+        },
+        {
+          "posicao": 2,
+          "numero": "4698",
+          "grupo": "25"
+        },
+        {
+          "posicao": 3,
+          "numero": "8153",
+          "grupo": "14"
+        },
+        {
+          "posicao": 4,
+          "numero": "9753",
+          "grupo": "14"
+        },
+        {
+          "posicao": 5,
+          "numero": "3212",
+          "grupo": "03"
+        },
+        {
+          "posicao": 6,
+          "numero": "7573",
+          "grupo": "19"
+        },
+        {
+          "posicao": 7,
+          "numero": "5900",
+          "grupo": "25"
+        },
+        {
+          "posicao": 8,
+          "numero": "8775",
+          "grupo": "19"
+        },
+        {
+          "posicao": 9,
+          "numero": "2528",
+          "grupo": "07"
+        },
+        {
+          "posicao": 10,
+          "numero": "9025",
+          "grupo": "07"
         }
       ]
     }
