@@ -1,9 +1,9 @@
 {
   "banca": "LottoTrivo",
-  "total_sorteios": 497,
+  "total_sorteios": 500,
   "primeiro_sorteio": "2026-11-09T01:30:00-03:00",
-  "ultimo_sorteio": "2026-12-28T15:30:00-03:00",
-  "atualizado_em": "2026-12-28T15:57:05-03:00",
+  "ultimo_sorteio": "2026-12-28T22:30:00-03:00",
+  "atualizado_em": "2026-12-28T23:21:37-03:00",
   "falhas": [],
   "draws": [
     {
@@ -28332,6 +28332,177 @@
           "posicao": 10,
           "numero": "9599",
           "grupo": "25"
+        }
+      ]
+    },
+    {
+      "id": "20261228183000",
+      "datetime": "2026-12-28T18:30:00-03:00",
+      "horario": "18:30",
+      "premios": [
+        {
+          "posicao": 1,
+          "numero": "2783",
+          "grupo": "21"
+        },
+        {
+          "posicao": 2,
+          "numero": "3263",
+          "grupo": "16"
+        },
+        {
+          "posicao": 3,
+          "numero": "3556",
+          "grupo": "14"
+        },
+        {
+          "posicao": 4,
+          "numero": "7625",
+          "grupo": "07"
+        },
+        {
+          "posicao": 5,
+          "numero": "8528",
+          "grupo": "07"
+        },
+        {
+          "posicao": 6,
+          "numero": "8474",
+          "grupo": "19"
+        },
+        {
+          "posicao": 7,
+          "numero": "6703",
+          "grupo": "01"
+        },
+        {
+          "posicao": 8,
+          "numero": "9781",
+          "grupo": "21"
+        },
+        {
+          "posicao": 9,
+          "numero": "4648",
+          "grupo": "12"
+        },
+        {
+          "posicao": 10,
+          "numero": "7531",
+          "grupo": "08"
+        }
+      ]
+    },
+    {
+      "id": "20261228203000",
+      "datetime": "2026-12-28T20:30:00-03:00",
+      "horario": "20:30",
+      "premios": [
+        {
+          "posicao": 1,
+          "numero": "5416",
+          "grupo": "04"
+        },
+        {
+          "posicao": 2,
+          "numero": "0000",
+          "grupo": "25"
+        },
+        {
+          "posicao": 3,
+          "numero": "0570",
+          "grupo": "18"
+        },
+        {
+          "posicao": 4,
+          "numero": "5730",
+          "grupo": "08"
+        },
+        {
+          "posicao": 5,
+          "numero": "0190",
+          "grupo": "23"
+        },
+        {
+          "posicao": 6,
+          "numero": "3327",
+          "grupo": "07"
+        },
+        {
+          "posicao": 7,
+          "numero": "7312",
+          "grupo": "03"
+        },
+        {
+          "posicao": 8,
+          "numero": "4007",
+          "grupo": "02"
+        },
+        {
+          "posicao": 9,
+          "numero": "4782",
+          "grupo": "21"
+        },
+        {
+          "posicao": 10,
+          "numero": "2191",
+          "grupo": "23"
+        }
+      ]
+    },
+    {
+      "id": "20261228223000",
+      "datetime": "2026-12-28T22:30:00-03:00",
+      "horario": "22:30",
+      "premios": [
+        {
+          "posicao": 1,
+          "numero": "8733",
+          "grupo": "09"
+        },
+        {
+          "posicao": 2,
+          "numero": "4534",
+          "grupo": "09"
+        },
+        {
+          "posicao": 3,
+          "numero": "4439",
+          "grupo": "10"
+        },
+        {
+          "posicao": 4,
+          "numero": "1992",
+          "grupo": "23"
+        },
+        {
+          "posicao": 5,
+          "numero": "9228",
+          "grupo": "07"
+        },
+        {
+          "posicao": 6,
+          "numero": "2065",
+          "grupo": "17"
+        },
+        {
+          "posicao": 7,
+          "numero": "9191",
+          "grupo": "23"
+        },
+        {
+          "posicao": 8,
+          "numero": "2975",
+          "grupo": "19"
+        },
+        {
+          "posicao": 9,
+          "numero": "2956",
+          "grupo": "14"
+        },
+        {
+          "posicao": 10,
+          "numero": "1819",
+          "grupo": "05"
         }
       ]
     }
